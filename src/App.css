@@ -185,3 +185,340 @@ a { color: inherit; text-decoration: none; }
   .seller-banner h2 { font-size: 28px; }
   .footer { padding: 30px 20px; flex-direction: column; align-items: flex-start; }
 }
+.seller-button {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.seller-modal .primary-button,
+.seller-modal .seller-button {
+  width: 100%;
+  margin-top: 12px;
+}
+/* AUTHENTICATION DROPDOWNS */
+.auth-dropdown {
+  position: relative;
+}
+
+.auth-dropdown > button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.auth-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 190px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  padding: 7px;
+  box-shadow: 0 12px 30px #00000018;
+  z-index: 100;
+}
+
+.auth-dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #4a5849;
+}
+
+.auth-dropdown-menu a:hover {
+  background: #edf5e9;
+  color: #278a48;
+}
+
+@media (max-width: 700px) {
+  .auth-dropdown {
+    display: none;
+  }
+}
+/* =========================================
+   NASTA NOW - LIVE TIME UI
+========================================= */
+
+.live-time {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  background: #f1f7ed;
+  border: 1px solid #e2eddb;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.live-time-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #278a48;
+}
+
+.live-time-details strong {
+  display: block;
+  font-size: 13px;
+  color: #263d2b;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.live-time-details small {
+  display: block;
+  font-size: 10px;
+  color: #738174;
+  margin-top: 3px;
+}
+
+.live-time-details span {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #278a48;
+  margin-top: 3px;
+}
+
+/* TIME-BASED HERO COLORS */
+
+.hero {
+  transition: background 0.5s ease;
+}
+
+.hero-morning {
+  --time-accent: #e9a23b;
+}
+
+.hero-afternoon {
+  --time-accent: #e38c36;
+}
+
+.hero-evening {
+  --time-accent: #d8784d;
+}
+
+.hero-night {
+  --time-accent: #6679bd;
+}
+
+.hero-morning .hero-sticker,
+.hero-afternoon .hero-sticker,
+.hero-evening .hero-sticker,
+.hero-night .hero-sticker {
+  background: var(--time-accent);
+  color: #ffffff;
+  transition: background 0.5s ease;
+}
+
+.hero-morning .live-dot,
+.hero-afternoon .live-dot,
+.hero-evening .live-dot,
+.hero-night .live-dot {
+  background: var(--time-accent);
+}
+
+.hero-image img {
+  transition: opacity 0.4s ease;
+}
+
+@media (max-width: 1100px) {
+  .live-time {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .live-time {
+    display: none;
+  }
+}
+
+/* =========================================
+   MORE OPTIONS NAVIGATION
+========================================= */
+
+.more-options-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 17px;
+  border: 1px solid #dcebdc;
+  border-radius: 12px;
+  background: #f1f7ed;
+  color: #278a48;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .4px;
+  transition: .25s ease;
+}
+
+.more-options-button:hover {
+  background: #278a48;
+  border-color: #278a48;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   MORE OPTIONS MODAL
+========================================= */
+
+.more-overlay {
+  z-index: 100;
+  backdrop-filter: blur(5px);
+}
+
+.more-modal {
+  width: min(680px, 95%);
+  max-height: 88vh;
+  padding: 28px;
+  overflow-y: auto;
+  animation: moreModalIn .25s ease;
+}
+
+@keyframes moreModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.more-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.more-modal-header h2 {
+  font: 800 28px Outfit, sans-serif;
+  color: #202b22;
+  margin: 8px 0;
+}
+
+.more-modal-header p {
+  color: #858b80;
+  font-size: 12px;
+  margin: 0;
+}
+
+.more-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.more-option-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #edeee7;
+  border-radius: 13px;
+  background: #fff;
+  color: #202b22;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.more-option-item:hover {
+  background: #f3f8ef;
+  border-color: #32934e;
+  transform: translateY(-2px);
+}
+
+.more-option-item > span {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #f1f7ed;
+  border-radius: 12px;
+  font-size: 21px;
+}
+
+.more-option-item > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.more-option-item b {
+  display: block;
+  font: 700 13px Outfit, sans-serif;
+  color: #263d2b;
+}
+
+.more-option-item small {
+  display: block;
+  color: #858b80;
+  font-size: 10px;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+.more-option-item > svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: #32934e;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .more-options-button {
+    padding: 11px 13px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 700px) {
+  .more-modal {
+    width: 100%;
+    padding: 21px;
+    border-radius: 18px;
+  }
+
+  .more-modal-header h2 {
+    font-size: 24px;
+  }
+
+  .more-options-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .more-option-item {
+    padding: 13px;
+  }
+
+  .more-option-item > span {
+    width: 38px;
+    height: 38px;
+  }
+
+  .more-options-button {
+    font-size: 11px;
+  }
+}
